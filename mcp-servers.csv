@@ -67,6 +67,7 @@ Close,CRM,https://mcp.close.com/mcp,API Key,https://help.close.com/docs/mcp-serv
 HubSpot,CRM,https://app.hubspot.com/mcp/v1/http,API Key,https://hubspot.com
 Needle,RAG-as-a-service,https://mcp.needle-ai.com/mcp,API Key,https://needle-ai.com
 Zapier,Automation,https://mcp.zapier.com/api/mcp/mcp,API Key,https://zapier.com
+Xquik,Social Media Automation,https://xquik.com/mcp,API Key,https://xquik.com
 Apify,Web Data Extraction Platform,https://mcp.apify.com,API Key,https://apify.com
 Dappier,RAG-as-a-Service,https://mcp.dappier.com/mcp,API Key,https://dappier.com/
 Mercado Libre,E-Commerce,https://mcp.mercadolibre.com/mcp,API Key,https://mcp.mercadolibre.com/
