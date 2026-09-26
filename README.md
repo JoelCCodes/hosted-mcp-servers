@@ -136,6 +136,8 @@ This is not an exhaustive list of all Hosted MCP servers. We maintain high stand
 | Manifold | Forecasting | `https://api.manifold.markets/v0/mcp` | Open | [Manifold](https://manifold.markets) |
 | Javadocs | Software Development | `https://www.javadocs.dev/mcp` | Open | [Javadocs.dev](https://javadocs.dev) |
 | CustomGPT.ai | RAG-as-a-service | `https://mcp.customgpt.ai` | API | [CustomGPT.ai](https://customgpt.ai) |
+| Statsnet | Business Data | `https://statsnet.co/mcp` | API Key | [Statsnet](https://statsnet.co) |
+
 
 ### MCP Clients
 
