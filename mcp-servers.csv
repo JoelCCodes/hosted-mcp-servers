@@ -1,4 +1,5 @@
 Name,Category,URL,Authentication,Maintainer
+Altworthy,Other,https://altworthy.com/mcp,Open (lookups) / OAuth (submissions),https://altworthy.com/agents
 Asana,Project Management,https://mcp.asana.com/sse,OAuth2.1,https://asana.com
 Audioscrape,RAG-as-a-Service,https://mcp.audioscrape.com,OAuth2.1,https://www.audioscrape.com
 Atlasian,Software Development,https://mcp.atlassian.com/v1/sse,OAuth2.1 🔐,https://atlassian.com
